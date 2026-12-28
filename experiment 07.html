@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Navigation Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .site-header {
+            display: block;
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 20px;
+        }
+
+        /* Inline-block navigation */
+        .inline-nav {
+            background-color: #444;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .inline-nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            margin: 0 5px;
+            background-color: #666;
+        }
+
+        .inline-nav a:hover {
+            background-color: #888;
+        }
+
+        /* Float navigation */
+        .float-nav {
+            background-color: #0066cc;
+            margin-top: 10px;
+        }
+
+        .float-nav a {
+            float: left;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+        }
+
+        .float-nav a:hover {
+            background-color: #004999;
+        }
+
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        My Website Navigation
+    </header>
+
+    <nav class="inline-nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <nav class="float-nav">
+        <a href="#">Dashboard</a>
+        <a href="#">Profile</a>
+        <a href="#">Messages</a>
+        <a href="#">Logout</a>
+        <div class="clear"></div>
+    </nav>
+</body>
+</html>
